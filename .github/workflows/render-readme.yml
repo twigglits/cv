@@ -4,14 +4,22 @@ on:
   push:
     branches: [ main ]
 
+# Never run two renders at once: both would try to push to main.
+concurrency:
+  group: render-cv
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    # The built-in GITHUB_TOKEN: scoped to this repo, expires when the job ends.
+    # contents: write to push the rendered files; pages: write to request a Pages rebuild.
+    permissions:
+      contents: write
+      pages: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.CV_TOKEN }}
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -50,6 +58,8 @@ jobs:
           else
             git commit -m 'Update docs/index.md and NAUDE_CV.pdf from README.md [skip ci]'
             git push
+            # A push made with GITHUB_TOKEN may not start a Pages build by itself, so ask for one.
+            gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
           fi
         env:
-          GITHUB_TOKEN: ${{ secrets.CV_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
