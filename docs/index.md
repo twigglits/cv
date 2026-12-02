@@ -27,7 +27,7 @@
   <thead>
     <tr>
       <th>Machine Learning Engineer — Spatialedge</th>
-      <th>Jun 2021 – Oct 2026</th>
+      <th>Jun 2021 – 2026</th>
     </tr>
   </thead>
 </table>
