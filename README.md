@@ -26,7 +26,7 @@
   <li>Built release-on-merge CI/CD in GitHub Actions: production Terraform plans on every PR into main, then apply, database migrations and ECS deploys on merge, with guards against stale re-runs, IAM bootstrap stacks shipped through CI behind guardrails, and hardened pipelines (Trivy, pinned actions)</li>
   <li>Brought 7 internal applications onto AWS (ECS, Aurora PostgreSQL, S3, Cognito, WAF, Amazon MWAA/Airflow) through staged Terraform rollouts, with single sign-on through the platform, provisioning scripts and runbooks</li>
   <li>Built the platform's MCP server (OAuth through Amazon Cognito, company Google accounts only) so staff can grant access, wire up and share apps from an AI assistant, with confirmed, single-use, audited writes</li>
-  <li>Designed and built a scheduled Python service that finds stalled rental applications, checks their documents with an Amazon Bedrock vision model and nudges applicants over a mobile messaging platform, with a labelled-set precision gate and a shadow-mode rollout</li>
+  <li>Designed and built a scheduled Python service that finds stalled rental applications, checks their documents with an Amazon Bedrock vision model and nudges applicants over a mobile messaging platform, with a labelled-set precision gate and and staggered rollout</li>
   <li>Built a nightly data mirror of the company's productivity monitoring software and a self-service productivity page where each employee sees only their own figures</li>
 </ul>
 <table style="margin-top:8px;">
