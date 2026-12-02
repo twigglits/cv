@@ -120,9 +120,9 @@
 
 <h2>CERTIFICATIONS</h2>
 <div><strong>AGI Strategy — BlueDot Impact — 2026</strong></div>
-<div class="justify">Issued Nov 2026 · Credential ID recvDtAHT5T054ZFr · <a href="https://bluedot.org/certification?id=recvDtAHT5T054ZFr">https://bluedot.org/certification?id=recvDtAHT5T054ZFr</a></div>
+<div class="justify">Issued Nov 2026 · Credential ID recvDtAHT5T054ZFr · https://bluedot.org/certification?id=recvDtAHT5T054ZFr</div>
 <div><strong>AWS Certified AI Practitioner — Amazon Web Services — 2026</strong></div>
-<div class="justify">Issued Sep 2026 · Expires Sep 2029 · Credential ID d5f69c7e1a5346f892c9fca47c120c09 (verify at <a href="https://aws.amazon.com/verification">aws.amazon.com/verification</a>)</div>
+<div class="justify">Issued Sep 2026 · Expires Sep 2029 · Credential ID d5f69c7e1a5346f892c9fca47c120c09 (verify at aws.amazon.com/verification)</div>
 <div><strong>Python for Data Science and Machine Learning Bootcamp — 2025</strong></div>
 <div class="justify">https://www.udemy.com/certificate/UC-1fcc8e47-b153-45b2-b43b-7c117e1fd2db/</div>
 <div><strong>Time Series Analysis, Forecasting and Machine Learning — 2025</strong></div>
