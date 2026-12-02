@@ -120,9 +120,9 @@
 
 <h2>CERTIFICATIONS</h2>
 <div><strong>AGI Strategy — BlueDot Impact — 2026</strong></div>
-<div class="justify">Issued Nov 2026 · Credential ID recvDtAHT5T054ZFr · <a href="https://bluedot.org/certification?id=recvDtAHT5T054ZFr">https://bluedot.org/certification?id=recvDtAHT5T054ZFr</a></div>
+<div class="justify">Issued Nov 2026 · Credential ID recvDtAHT5T054ZFr · https://bluedot.org/certification?id=recvDtAHT5T054ZFr</div>
 <div><strong>AWS Certified AI Practitioner — Amazon Web Services — 2026</strong></div>
-<div class="justify">Issued Sep 2026 · Expires Sep 2029 · Credential ID d5f69c7e1a5346f892c9fca47c120c09 (verify at <a href="https://aws.amazon.com/verification">aws.amazon.com/verification</a>)</div>
+<div class="justify">Issued Sep 2026 · Expires Sep 2029 · Credential ID d5f69c7e1a5346f892c9fca47c120c09 (verify at aws.amazon.com/verification)</div>
 <div><strong>Python for Data Science and Machine Learning Bootcamp — 2025</strong></div>
 <div class="justify">https://www.udemy.com/certificate/UC-1fcc8e47-b153-45b2-b43b-7c117e1fd2db/</div>
 <div><strong>Time Series Analysis, Forecasting and Machine Learning — 2025</strong></div>
@@ -138,5 +138,10 @@
 
 <h2>HOBBIES</h2>
 <div class="justify">
-  <strong>Exploring number theory</strong> — experimental work on the open <strong>Erdős–Straus conjecture</strong>, building four independent solution-counting engines (C, Rust, CUDA, Python) agreeing byte-for-byte to compute the largest per-prime dataset I can from my local machine (~278k hard-class primes up to 2×10⁹), confirming empirical lognormal laws via blind minima prediction, machine-verifying proof-attempt theorems, and extending the problem to the negative integers. https://github.com/twigglits/erdos-straus-conjecture--expansion
+  <strong>Exploring number theory</strong> — experimental work on the open <strong>Erdős–Straus conjecture</strong>, building four independent solution-counting engines (C, Rust, CUDA, Python) agreeing byte-for-byte to compute the largest per-prime dataset I can from my local machine (~278k hard-class primes up to 2×10⁹), confirming empirical lognormal laws via blind minima prediction, machine-verifying proof-attempt theorems, and extending the problem to the negative integers.
 </div>
+<div>Code: <a href="https://github.com/twigglits/erdos-straus-conjecture--expansion">https://github.com/twigglits/erdos-straus-conjecture--expansion</a></div>
+<div class="justify" style="margin-top:6px;">
+  Similar work on the open <strong>Collatz conjecture</strong>: exact arbitrary-precision counterexample searches in Rust and CUDA (1,257 selected starts above 2⁷¹, up to 8,198 bits, all reaching 1, each replayed and checked in Lean), and 200+ Lean 4 files of machine-checked lemmas and certificates behind written exclusions of whole families of nontrivial cycles and bounds on divergent orbits. The conjecture remains open: no counterexample or complete proof is claimed.
+</div>
+<div>Code: <a href="https://github.com/twigglits/collatz-conjecture--expansion">https://github.com/twigglits/collatz-conjecture--expansion</a></div>
