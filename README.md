@@ -7,10 +7,8 @@
 
 <h2>SUMMARY</h2>
 <div class="justify">
-  Senior Machine Learning Engineer with 5 years of experience delivering production-level ML models for a major retailer. Former Co-founder of a non-profit that developed open-source epidemiology simulation software used by the World Health Organization.<br> My strength lies in rapidly deploying observable, impactful models that drive key business decisions in their organizations. I enjoy taking on difficult problems and developing solutions at a rapid pace whilst maintaining measurable and observable improvement in automation, optimization and model accuracy. I enjoy working with hardworking people who want to get results fast, can communicate effectively, and are open to feedback so that decisions can be made and improvements can be implemented.<br>
-  <br>I am extremely passionate and competent in building AI agents and workflows that can automate complex tasks and improve productivity. I have experience building and deploying AI agents using Claude Code, OpenCode, MCP tool setup, A2A (Agent to Agent), ACP, Skills, agent orchestration, testing frameworks, playwright, evals, Claude Code agent orchestration pipelines, and Generative AI workflows and orchestration. I am always looking for new ways to improve my skills and stay up-to-date with the latest technologies.<br>
-  
-  <br> Strong hands-on MLOps experience: designing GitLab CI/CD pipelines with clear build/test/deploy/release stages and integrated vulnerability scanning (dependencies, containers, and IaC), implemented automated retraining and deployment pipelines, and monitoring on Grafana/cloud monitoring for data drift with structured logging, alerting, and model explainability/score attribution using SHAP (Shapley values). Experienced in deploying and scaling Kubernetes clusters, and selecting pragmatic serving patterns on GCP (Cloud Run/Vertex AI/Pub Sub) and AWS (Bedrock/Sagemaker) depending on latency, cost, and operational overhead.
+  Senior AI Engineer with 5+ years of production machine learning, now leading the AWS platform behind an internal AI operating system at IGrow Wealth Investments. Previously delivered production ML models for a major retailer and for financial-sector clients at Spatialedge, and co-founded a non-profit whose open-source epidemiology simulation software was used by the World Health Organization.<br>
+  I build AI agents and workflows that automate complex work, using Claude Code, OpenCode, MCP servers and tools, A2A, ACP, Skills, agent orchestration, evals and Playwright testing. Strong MLOps background: GitLab and GitHub Actions CI/CD with vulnerability scanning, automated retraining and deployment, drift monitoring with Grafana and structured logging, SHAP explainability, Kubernetes, and pragmatic serving on GCP (Cloud Run, Vertex AI, Pub/Sub) and AWS (Bedrock, SageMaker, ECS). I ship observable, measurable improvements fast, and work best with hardworking people who communicate clearly and are open to feedback.
  </div>
 <hr/>
 
@@ -23,6 +21,14 @@
     </tr>
   </thead>
 </table>
+<ul class="justify" style="margin-top:4px;">
+  <li>Technical lead for the AWS platform behind IGrow's internal AI operating system: multi-account Terraform (dev, prod, management), IAM Identity Center access for the engineering team, code-owner reviews, and 180+ pull requests across 12 repositories</li>
+  <li>Built release-on-merge CI/CD in GitHub Actions: production Terraform plans on every PR into main, then apply, database migrations and ECS deploys on merge, with guards against stale re-runs, IAM bootstrap stacks shipped through CI behind guardrails, and hardened pipelines (Trivy, pinned actions)</li>
+  <li>Brought 7 internal applications onto AWS (ECS, Aurora PostgreSQL, S3, Cognito, WAF, Amazon MWAA/Airflow) through staged Terraform rollouts, with single sign-on through the platform, provisioning scripts and runbooks</li>
+  <li>Built the platform's MCP server (OAuth through Amazon Cognito, company Google accounts only) so staff can grant access, wire up and share apps from an AI assistant, with confirmed, single-use, audited writes</li>
+  <li>Designed and built a scheduled Python service that finds stalled rental applications, checks their documents with an Amazon Bedrock vision model and nudges applicants over a mobile messaging platform, with a labelled-set precision gate and and staggered rollout</li>
+  <li>Built a nightly data mirror of the company's productivity monitoring software and a self-service productivity page where each employee sees only their own figures</li>
+</ul>
 <table style="margin-top:8px;">
   <thead>
     <tr>
@@ -127,10 +133,10 @@
 <div class="justify">https://www.udemy.com/certificate/UC-1fcc8e47-b153-45b2-b43b-7c117e1fd2db/</div>
 <div><strong>Time Series Analysis, Forecasting and Machine Learning — 2025</strong></div>
 <div class="justify">https://www.udemy.com/certificate/UC-a567a1fa-c83a-43d9-82ff-df5cdacb4d5e/</div>
-<div><strong>Data Science and Machine Learning Bootcamp with R — 2019</strong></div>
-<div class="justify">https://www.udemy.com/certificate/UC-65MDQ02B/</div>
 <div><strong>React - The Complete Guide 2025 (incl. Next.js, Redux) — 2025</strong></div>
 <div class="justify">https://www.udemy.com/certificate/UC-acdec4cd-ae82-4216-9cd3-212d2e0a63ee/</div>
+<div><strong>Data Science and Machine Learning Bootcamp with R — 2019</strong></div>
+<div class="justify">https://www.udemy.com/certificate/UC-65MDQ02B/</div>
 <div><strong>Calculus 1 — 2019</strong></div>
 <div class="justify">https://www.udemy.com/certificate/UC-37U23IL1/</div>
 
