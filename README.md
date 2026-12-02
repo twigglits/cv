@@ -138,5 +138,10 @@
 
 <h2>HOBBIES</h2>
 <div class="justify">
-  <strong>Exploring number theory</strong> — experimental work on the open <strong>Erdős–Straus conjecture</strong>, building four independent solution-counting engines (C, Rust, CUDA, Python) agreeing byte-for-byte to compute the largest per-prime dataset I can from my local machine (~278k hard-class primes up to 2×10⁹), confirming empirical lognormal laws via blind minima prediction, machine-verifying proof-attempt theorems, and extending the problem to the negative integers. https://github.com/twigglits/erdos-straus-conjecture--expansion
+  <strong>Exploring number theory</strong> — experimental work on the open <strong>Erdős–Straus conjecture</strong>, building four independent solution-counting engines (C, Rust, CUDA, Python) agreeing byte-for-byte to compute the largest per-prime dataset I can from my local machine (~278k hard-class primes up to 2×10⁹), confirming empirical lognormal laws via blind minima prediction, machine-verifying proof-attempt theorems, and extending the problem to the negative integers.
 </div>
+<div>Code: <a href="https://github.com/twigglits/erdos-straus-conjecture--expansion">https://github.com/twigglits/erdos-straus-conjecture--expansion</a></div>
+<div class="justify" style="margin-top:6px;">
+  Similar work on the open <strong>Collatz conjecture</strong>: exact arbitrary-precision counterexample searches in Rust and CUDA (1,257 selected starts above 2⁷¹, up to 8,198 bits, all reaching 1, each replayed and checked in Lean), and 200+ Lean 4 files of machine-checked lemmas and certificates behind written exclusions of whole families of nontrivial cycles and bounds on divergent orbits. The conjecture remains open: no counterexample or complete proof is claimed.
+</div>
+<div>Code: <a href="https://github.com/twigglits/collatz-conjecture--expansion">https://github.com/twigglits/collatz-conjecture--expansion</a></div>
