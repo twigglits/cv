@@ -11,8 +11,6 @@
   <br>I am extremely passionate and competent in building AI agents and workflows that can automate complex tasks and improve productivity. I have experience building and deploying AI agents using Claude Code, OpenCode, MCP tool setup, A2A (Agent to Agent), ACP, Skills, agent orchestration, testing frameworks, playwright, evals, Claude Code agent orchestration pipelines, and Generative AI workflows and orchestration. I am always looking for new ways to improve my skills and stay up-to-date with the latest technologies.<br>
   
   <br> Strong hands-on MLOps experience: designing GitLab CI/CD pipelines with clear build/test/deploy/release stages and integrated vulnerability scanning (dependencies, containers, and IaC), implemented automated retraining and deployment pipelines, and monitoring on Grafana/cloud monitoring for data drift with structured logging, alerting, and model explainability/score attribution using SHAP (Shapley values). Experienced in deploying and scaling Kubernetes clusters, and selecting pragmatic serving patterns on GCP (Cloud Run/Vertex AI/Pub Sub) and AWS (Bedrock/Sagemaker) depending on latency, cost, and operational overhead.
-  <br>
-  <br> In other words, I get shit done!
  </div>
 <hr/>
 
@@ -20,8 +18,16 @@
 <table>
   <thead>
     <tr>
+      <th>Senior AI Engineer — IGrow Wealth Investments</th>
+      <th>Oct 2026 – Present</th>
+    </tr>
+  </thead>
+</table>
+<table style="margin-top:8px;">
+  <thead>
+    <tr>
       <th>Machine Learning Engineer — Spatialedge</th>
-      <th>Jun 2021 – Present</th>
+      <th>Jun 2021 – Oct 2026</th>
     </tr>
   </thead>
 </table>
@@ -94,8 +100,18 @@
 <hr/>
 
 <h2>HACKATHON PROJECTS</h2>
-<div><strong>AI Kernel Killswitch — LLM Safety &amp; Containment</strong></div>
-<div class="justify">https://github.com/twigglits/AI_kernel_killswitch</div>
+<div><strong>Agent Containment Dead-Switch — AI Agent Evaluation Security</strong></div>
+<div>Apart Research · AI Incident Response Sprint · Sep 2026</div>
+<div>Project: <a href="https://apartresearch.com/sprints/projects/agentcontainmentdeadswitch-xe7s">https://apartresearch.com/sprints/projects/agentcontainmentdeadswitch-xe7s</a></div>
+<div>Code: <a href="https://github.com/twigglits/agent-containment-dead-switch">https://github.com/twigglits/agent-containment-dead-switch</a></div>
+<ul class="justify" style="margin-top:4px;">
+  <li>Designed and built a fail-closed “dead-switch” that contains an AI agent under cyber-capability evaluation even if it fully compromises its sandbox VM and the supervisory VM above it: an off-host controller with run leases, a deletable egress chokepoint and a host-independent hardware reset, validated live on a three-node Hetzner fleet (Rust, Python, QEMU/KVM, Terraform)</li>
+</ul>
+
+<div style="margin-top:8px;"><strong>AI Kernel Killswitch — LLM Safety &amp; Containment</strong></div>
+<div>Apart Research · Global South AI Safety Hackathon · Jun 2026</div>
+<div>Project: <a href="https://apartresearch.com/sprints/projects/ai-kernel-killswitch-bj80">https://apartresearch.com/sprints/projects/ai-kernel-killswitch-bj80</a></div>
+<div>Code: <a href="https://github.com/twigglits/AI_kernel_killswitch">https://github.com/twigglits/AI_kernel_killswitch</a></div>
 <ul class="justify" style="margin-top:4px;">
   <li>Built a last-resort containment mechanism for self-hosted LLMs: a harness-gated killswitch that verifies an authenticated AES-256-GCM(KILL) payload embedded in a prompt, sets a fail-closed fuse, and fires two independent, irreversible erasure paths (LUKS crypto-shred)</li>
 </ul>
@@ -103,6 +119,10 @@
 <hr/>
 
 <h2>CERTIFICATIONS</h2>
+<div><strong>AGI Strategy — BlueDot Impact — 2026</strong></div>
+<div class="justify">Issued Nov 2026 · Credential ID recvDtAHT5T054ZFr · <a href="https://bluedot.org/certification?id=recvDtAHT5T054ZFr">https://bluedot.org/certification?id=recvDtAHT5T054ZFr</a></div>
+<div><strong>AWS Certified AI Practitioner — Amazon Web Services — 2026</strong></div>
+<div class="justify">Issued Sep 2026 · Expires Sep 2029 · Credential ID d5f69c7e1a5346f892c9fca47c120c09 (verify at <a href="https://aws.amazon.com/verification">aws.amazon.com/verification</a>)</div>
 <div><strong>Python for Data Science and Machine Learning Bootcamp — 2025</strong></div>
 <div class="justify">https://www.udemy.com/certificate/UC-1fcc8e47-b153-45b2-b43b-7c117e1fd2db/</div>
 <div><strong>Time Series Analysis, Forecasting and Machine Learning — 2025</strong></div>
