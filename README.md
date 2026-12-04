@@ -22,7 +22,7 @@
   </thead>
 </table>
 <ul class="justify" style="margin-top:4px;">
-  <li>Technical lead for the AWS platform behind IGrow's internal AI operating system: multi-account Terraform (dev, prod, management), IAM Identity Center access for the engineering team, code-owner reviews, and 180+ pull requests across 12 repositories</li>
+  <li>Technical lead for the AWS platform behind IGrow's internal AI operating system: multi-account Terraform (dev, prod, management), IAM Identity Center access for the engineering team, and code-owner reviews across 10+ repositories</li>
   <li>Built release-on-merge CI/CD in GitHub Actions: production Terraform plans on every PR into main, then apply, database migrations and ECS deploys on merge, with guards against stale re-runs, IAM bootstrap stacks shipped through CI behind guardrails, and hardened pipelines (Trivy, pinned actions)</li>
   <li>Brought 7 internal applications onto AWS (ECS, Aurora PostgreSQL, S3, Cognito, WAF, Amazon MWAA/Airflow) through staged Terraform rollouts, with single sign-on through the platform, provisioning scripts and runbooks</li>
   <li>Built the platform's MCP server (OAuth through Amazon Cognito, company Google accounts only) so staff can grant access, wire up and share apps from an AI assistant, with confirmed, single-use, audited writes</li>
@@ -53,7 +53,7 @@
   <strong>Tools:</strong> Claude Code, OpenCode, MCP tool setup, agent orchestration, testing frameworks, playwright, Claude Code agent orchestration pipelines, Generative AI workflows and orchestration
 </div>
 <div class="justify">
-  <strong>Languages &amp; Frameworks:</strong> Python, C++, SQL, JavaScript, TypeScript, Ruby, Bash, C
+  <strong>Languages &amp; Frameworks:</strong> Python, Rust, C++, SQL, JavaScript, TypeScript, Ruby, Bash, C
 </div>
 <div class="justify">
   <strong>ML &amp; Data Science:</strong> PyTorch, Scikit-Learn, TensorFlow, Time Series Forecasting, Machine Learning, Computer Vision
